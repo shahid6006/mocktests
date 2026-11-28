@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf8f3;
+  --paper-alt: #f1ede4;
+  --card: #ffffff;
+  --ink: #14181f;
+  --ink-soft: #434b57;
+  --ink-muted: #68707d;
+  --rule: #dcd5c7;
+  --rule-strong: #bfb6a4;
+  --crimson: #8c1d24;
+  --crimson-bg: #fdf2f2;
+  --navy: #1b365d;
+  --navy-bg: #edf2f8;
+  --emerald: #155e42;
+  --emerald-bg: #ebf6f1;
+  --amber: #945611;
+  --amber-bg: #fef6e8;
+  --violet: #4d2c7a;
+  --violet-bg: #f3eefb;
+  --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--serif);
+}
+
+.font-data {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+/* Formatted statement lists & matching tables inside rich question prompts */
+.q-rich .stmt-list {
+  margin: 12px 0 10px 0;
+  padding-left: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.q-rich .stmt-list li {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 9px 13px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.q-rich .match-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.9rem;
+}
+
+.q-rich .match-tbl th,
+.q-rich .match-tbl td {
+  border: 1px solid var(--rule-strong);
+  padding: 8px 11px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.q-rich .match-tbl th {
+  background: var(--paper-alt);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
